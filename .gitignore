@@ -1,0 +1,21 @@
+# Runtime data and private credentials
+/messenger/storage/**
+!/messenger/storage/**/
+!/messenger/storage/**/.gitkeep
+/messenger/config/admin.local.php
+/messenger/push/vendor/
+.env
+.env.*
+!.env.example
+*.db
+*.db-*
+*.sqlite*
+*.log
+*.pem
+*.key
+*.p12
+*.pfx
+*firebase*adminsdk*.json
+*service-account*.json
+google-services.json
+local.properties
