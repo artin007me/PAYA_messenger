@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="440" viewBox="0 0 360 440" fill="none" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"><defs><linearGradient id="ink" x2=".8" y2="1"><stop stop-color="#bc7393"/><stop offset="1" stop-color="#8753be"/></linearGradient></defs><g stroke="url(#ink)" opacity=".57">
+<g transform="translate(18 20) rotate(-18 24 25)"><path d="M6 19Q6 5 20 7l5 5 7-6 10 8v17Q25 49 9 33Z"/><path d="m9 15-4-9 13 3m15 0 10-5-1 14M16 24h1m13 0h1m-11 7q5 5 10-1"/></g>
+<path d="m112 14 5 12 13 1-10 9 3 13-12-7-11 7 2-13-10-9 14-1Zm78 2 21 22-33 13 12-35Zm3 12 7 8m-12 4 4 3"/>
+<g transform="translate(264 16) rotate(22 22 20)"><path d="M4 13q0-8 8-8h22q8 0 8 8v15q0 8-8 8H17L7 44V35q-3-2-3-7Z"/><path d="M13 16h20m-20 8h14"/></g>
+<path d="M75 81c-23-14-25 15-6 25l6 4 6-4c20-12 16-38-6-25Zm75-10c9 0 16 7 16 16s-7 16-16 16-16-7-16-16 7-16 16-16Zm-8 14h1m15 0h1m-17 8q8 8 16 0"/>
+<g transform="translate(216 85) rotate(-24)"><path d="M0 0h38v24H0ZM0 0l19 14L38 0"/></g>
+<path d="m307 76 4 9 10 2-7 7 1 11-9-5-9 5 2-10-8-7 11-2ZM15 143l43-12-18 43-8-18-17-13Zm17 13 16-15"/>
+<g transform="translate(96 137) rotate(15)"><path d="M0 5h34v28H0ZM34 11h5q13 10-5 16M-3 38h40M9-4q-5-5 0-9m12 9q-5-5 0-9"/></g>
+<path d="M187 126q13 8 11 23l-9 17h-16l-8-17q-3-16 12-23Zm-13 46h14m-12 5h10M268 137l27-8 8 36-27 8ZM270 144l27-8m-18 25 15-4"/>
+<path d="M28 218q-17-26 2-31 12-4 15 9 4-11 13-7 16 8-11 32l-7 7-12-10ZM96 210l6-13 13 5 9 12-4 18-17 7-16-12 9-17Zm7-1 5 4m2 15 4-3"/>
+<g transform="translate(169 210) rotate(-20)"><path d="M0 7q18-16 36 0v26H0ZM6 6l6-14h12l6 14M10 20h16m-8-6v12"/></g>
+<path d="m250 206 13 13 13-13m-13 13v23m-12 0h24M318 199q25-9 23 14l-8 8 8 13-16 8-9-12 10-9q-15-3-8-22Z"/>
+<path d="M12 291q21-26 45 0l-21 12-24-12Zm8 8 17 26 14-28M85 270l12 8 12-8-4 14 10 9-15 1-7 13-3-14-14-7 13-3Z"/>
+<g transform="translate(145 281) rotate(17)"><rect width="42" height="29" rx="7"/><path d="M12 8v12m-6-6h12m12-4h1m5 9h1"/></g>
+<path d="m230 282 5-12 12 5 6 24-24 6-8-16 9-7ZM293 291q14-30 30-10-3 21-24 33 4-13-6-23Zm12 6 10-9"/>
+<g transform="translate(15 355) rotate(-14)"><path d="M3 16 15 2h24l12 14-24 30L3 16Zm0 0h48M15 2l-3 14 15 30 15-30-3-14"/></g>
+<path d="M100 355q-15 7-5 22l13 9 12-10q10-16-5-21-8 0-9 9-1-10-6-9Zm67-14v39m0-30 23-5v28m-23 7q-12-7-14 3t14-3Zm23-7q-12-7-14 3t14-3Z"/>
+<g transform="translate(237 354) rotate(24)"><path d="M0 8h38v28H0ZM-4 8h46V0H-4ZM19 0v36M19 0q-20-22-20-8 1 8 20 8Zm0 0q20-22 20-8-1 8-20 8Z"/></g>
+<path d="m318 354 6 12 13 2-10 9 3 14-13-7-12 7 3-14-10-9 14-2ZM57 413q16-19 34 0m30-4 8 7 13-14m72 11q15 13 30-2m40 1 9-10 10 10-10 10Z"/>
+</g></svg>

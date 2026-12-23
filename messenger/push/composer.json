@@ -1,0 +1,10 @@
+{
+  "require": {
+    "minishlink/web-push": "~11.0.1",
+    "php-http/guzzle7-adapter": "^1.1"
+  },
+  "config": {
+    "platform": {"php": "8.2.0"},
+    "allow-plugins": {"php-http/discovery": false}
+  }
+}
